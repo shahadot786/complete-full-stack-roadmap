@@ -5,6 +5,9 @@
     },
     {
       "pattern": "^https://www.linkedin.com"
+    },
+    {
+      "pattern": "^#(%EF%B8%8F|\uFE0F)"
     }
   ],
   "timeout": "20s",
@@ -15,6 +18,7 @@
     200,
     206,
     401,
-    403
+    403,
+    429
   ]
 }

@@ -399,7 +399,7 @@ Settings → Editor → Live Templates
 
 **VS Code:**
 - [Official Documentation](https://code.visualstudio.com/docs)
-- [VS Code Can Do That?](https://vscodecandothat.com/)
+- [Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
 - [Awesome VS Code](https://github.com/viatsko/awesome-vscode)
 
 **JetBrains:**
