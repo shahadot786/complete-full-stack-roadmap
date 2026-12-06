@@ -16,10 +16,10 @@
    - Hands-on tutorials
    - Free online course
 
-3. **[Interneting Is Hard](https://www.internetingishard.com/)**
-   - Friendly web development tutorials
+3. **[MDN Web Docs: Learn HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)**
+   - Authoritative HTML reference and tutorials
    - Step-by-step guides
-   - Beautiful illustrations
+   - Interactive examples
 
 ### JavaScript
 

@@ -164,7 +164,7 @@
 - [Flutter CLI](https://docs.flutter.dev/reference/flutter-cli)
 - [Dart CLI](https://dart.dev/tools/dart-tool)
 - [FVM](https://fvm.app/) - Flutter Version Management
-- [Melos](https://melos.invertase.dev/) - Monorepo management
+- [Melos](https://github.com/invertase/melos) - Monorepo management
 
 ### Design
 - [Figma](https://www.figma.com/) + Flutter plugins

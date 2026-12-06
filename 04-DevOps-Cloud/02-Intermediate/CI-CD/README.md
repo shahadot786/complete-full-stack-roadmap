@@ -41,4 +41,4 @@ Continuous Integration and Continuous Deployment (CI/CD) is the heart of DevOps.
 
 ## 📝 Exercises
 - [GitHub Skills: Hello GitHub Actions](https://github.com/skills/hello-github-actions)
-- [LabEx CI/CD Labs](https://labex.io/tracks/cicd)
+- [GitHub Skills: Test with Actions](https://github.com/skills/test-with-actions)

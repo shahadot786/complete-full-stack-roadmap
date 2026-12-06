@@ -11,7 +11,7 @@
 - [Boston Housing](https://www.kaggle.com/c/boston-housing) - Regression
 
 ## Advanced
-- [ImageNet](https://www.image-net.org/) - Large-scale images
+- [ImageNet (ILSVRC)](https://www.kaggle.com/c/imagenet-object-localization-challenge) - Large-scale images
 - [COCO](https://cocodataset.org/) - Object detection
 - [SQuAD](https://rajpurkar.github.io/SQuAD-explorer/) - Question answering
 
