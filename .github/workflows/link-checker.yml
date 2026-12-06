@@ -13,6 +13,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # markdown-link-check strips the emoji variation selector when it derives
+      # GitHub heading anchors, so links like `#%EF%B8%8F-system-design` are
+      # reported as 404 even though GitHub generates exactly those hrefs. The
+      # config ignores only those fragments; every other anchor is still checked.
       - name: Check links in markdown files
         uses: tcort/github-action-markdown-link-check@v1
         with:
