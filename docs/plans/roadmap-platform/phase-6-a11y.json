@@ -1,0 +1,200 @@
+{
+  "checkedAt": "2026-11-25T06:44:45.056Z",
+  "base": "http://127.0.0.1:4173",
+  "axeTags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa"
+  ],
+  "notes": {
+    "720": "200% browser zoom equivalent for a 1440 CSS-pixel viewport"
+  },
+  "results": [
+    {
+      "path": "/",
+      "width": 390,
+      "layout": {
+        "title": "Pick a path. Track it. Ship it. · StackPath",
+        "h1": "Pick a path. Track it. Ship it.",
+        "viewportWidth": 390,
+        "scrollWidth": 390,
+        "bodyFontSize": 16,
+        "focusableCount": 29,
+        "firstFocusable": "<a href=\"#main\" class=\"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-",
+        "positiveTabindex": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 23,
+        "incomplete": 1
+      }
+    },
+    {
+      "path": "/roadmaps/frontend/",
+      "width": 390,
+      "layout": {
+        "title": "Frontend development · StackPath",
+        "h1": "Frontend development",
+        "viewportWidth": 390,
+        "scrollWidth": 390,
+        "bodyFontSize": 16,
+        "focusableCount": 35,
+        "firstFocusable": "<a href=\"#main\" class=\"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-",
+        "positiveTabindex": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 24,
+        "incomplete": 2
+      }
+    },
+    {
+      "path": "/roadmaps/frontend/html-css/",
+      "width": 390,
+      "layout": {
+        "title": "HTML5 & CSS3 Mastery · Frontend development · StackPath",
+        "h1": "HTML5 & CSS3 Mastery",
+        "viewportWidth": 390,
+        "scrollWidth": 390,
+        "bodyFontSize": 16,
+        "focusableCount": 19,
+        "firstFocusable": "<a href=\"#main\" class=\"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-",
+        "positiveTabindex": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 19,
+        "incomplete": 1
+      }
+    },
+    {
+      "path": "/",
+      "width": 720,
+      "layout": {
+        "title": "Pick a path. Track it. Ship it. · StackPath",
+        "h1": "Pick a path. Track it. Ship it.",
+        "viewportWidth": 720,
+        "scrollWidth": 720,
+        "bodyFontSize": 16,
+        "focusableCount": 29,
+        "firstFocusable": "<a href=\"#main\" class=\"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-",
+        "positiveTabindex": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 23,
+        "incomplete": 1
+      }
+    },
+    {
+      "path": "/roadmaps/frontend/",
+      "width": 720,
+      "layout": {
+        "title": "Frontend development · StackPath",
+        "h1": "Frontend development",
+        "viewportWidth": 720,
+        "scrollWidth": 720,
+        "bodyFontSize": 16,
+        "focusableCount": 35,
+        "firstFocusable": "<a href=\"#main\" class=\"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-",
+        "positiveTabindex": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 24,
+        "incomplete": 2
+      }
+    },
+    {
+      "path": "/roadmaps/frontend/html-css/",
+      "width": 720,
+      "layout": {
+        "title": "HTML5 & CSS3 Mastery · Frontend development · StackPath",
+        "h1": "HTML5 & CSS3 Mastery",
+        "viewportWidth": 720,
+        "scrollWidth": 720,
+        "bodyFontSize": 16,
+        "focusableCount": 19,
+        "firstFocusable": "<a href=\"#main\" class=\"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-",
+        "positiveTabindex": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 19,
+        "incomplete": 1
+      }
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "layout": {
+        "title": "Pick a path. Track it. Ship it. · StackPath",
+        "h1": "Pick a path. Track it. Ship it.",
+        "viewportWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyFontSize": 16,
+        "focusableCount": 35,
+        "firstFocusable": "<a href=\"#main\" class=\"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-",
+        "positiveTabindex": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 23,
+        "incomplete": 1
+      }
+    },
+    {
+      "path": "/roadmaps/frontend/",
+      "width": 1440,
+      "layout": {
+        "title": "Frontend development · StackPath",
+        "h1": "Frontend development",
+        "viewportWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyFontSize": 16,
+        "focusableCount": 41,
+        "firstFocusable": "<a href=\"#main\" class=\"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-",
+        "positiveTabindex": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 25,
+        "incomplete": 2
+      }
+    },
+    {
+      "path": "/roadmaps/frontend/html-css/",
+      "width": 1440,
+      "layout": {
+        "title": "HTML5 & CSS3 Mastery · Frontend development · StackPath",
+        "h1": "HTML5 & CSS3 Mastery",
+        "viewportWidth": 1440,
+        "scrollWidth": 1440,
+        "bodyFontSize": 16,
+        "focusableCount": 25,
+        "firstFocusable": "<a href=\"#main\" class=\"sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-surface focus:px-",
+        "positiveTabindex": []
+      },
+      "axe": {
+        "violations": [],
+        "passes": 23,
+        "incomplete": 1
+      }
+    }
+  ],
+  "tabOrder": [
+    "Skip to content",
+    "StackPath",
+    "Roadmaps",
+    "Search⌘K",
+    "Progress",
+    "About"
+  ],
+  "reducedMotion": {
+    "prefersReducedMotion": true,
+    "animatedElements": 37,
+    "maxDurationSeconds": 0.00001
+  },
+  "consoleErrors": []
+}
